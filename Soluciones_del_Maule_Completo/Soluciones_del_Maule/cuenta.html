@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Consulta tus solicitudes de servicio enviadas a Soluciones del Maule." />
+  <title>Mis solicitudes | Soluciones del Maule</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <span class="top-bar-location"><strong>Talca</strong> y sus alrededores</span>
+      <div class="top-bar-actions">
+        <span class="top-bar-hours">Lun–Sáb · 08:30–20:00 · Urgencias coordinadas</span>
+      </div>
+    </div>
+  </div>
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="nav-brand-group">
+        <a href="index.html" class="brand-logo" aria-label="Soluciones del Maule Inicio">
+          <img src="assets/logo-soluciones-maule.jpeg" alt="Logotipo Soluciones del Maule" width="170" height="113" />
+        </a>
+      </div>
+      <div class="nav-actions-group">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="acceso.html" class="nav-login-action" id="userNavLink">Inicia sesión</a>
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Inicio y servicios</a>
+        <a href="empresa.html">Sobre la empresa</a>
+        <a href="cotizacion.html" id="quoteNavLink" hidden>Cotización</a>
+        <a href="preguntas.html">Preguntas frecuentes</a>
+        <a href="cuenta.html" aria-current="page">Mi cuenta</a>
+        <a class="instagram-link" href="https://www.instagram.com/solucionesdelmaule.cl/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/instagram-icon.svg" alt="" aria-hidden="true" />Instagram
+        </a>
+        <a href="#" class="btn btn-whatsapp-nav js-whatsapp-direct" data-servicio="Consulta General">
+          <span class="wa-icon"><img src="assets/whatsapp-icon.svg" alt="" aria-hidden="true" /></span>WhatsApp Directo
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main class="section">
+    <div class="container dashboard-container">
+      <div class="dashboard-heading">
+        <div>
+          <span class="section-tag">Área de cliente</span>
+          <h1>Mis solicitudes</h1>
+          <p id="accountWelcome"></p>
+        </div>
+        <div class="dashboard-actions">
+          <a class="btn btn-primary" href="cotizacion.html">Nueva solicitud</a>
+          <button type="button" class="btn btn-outline-dark" id="logoutButton">Cerrar sesión</button>
+        </div>
+      </div>
+      <p id="accountFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+      <div id="accountQuotes" class="quote-list" aria-live="polite"></div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-bottom"><p>© 2026 Soluciones del Maule. Todos los derechos reservados.</p></div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/account.js"></script>
+</body>
+</html>

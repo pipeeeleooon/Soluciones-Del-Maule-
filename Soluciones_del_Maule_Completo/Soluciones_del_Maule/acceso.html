@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Acceso seguro para clientes y administración de Soluciones del Maule." />
+  <title>Acceso | Soluciones del Maule</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <span class="top-bar-location"><strong>Talca</strong> y sus alrededores</span>
+      <div class="top-bar-actions">
+        <span class="top-bar-hours">Lun–Sáb · 08:30–20:00 · Urgencias coordinadas</span>
+      </div>
+    </div>
+  </div>
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="nav-brand-group">
+        <a href="index.html" class="brand-logo" aria-label="Soluciones del Maule Inicio">
+          <img src="assets/logo-soluciones-maule.jpeg" alt="Logotipo Soluciones del Maule" width="170" height="113" />
+        </a>
+      </div>
+      <div class="nav-actions-group">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="acceso.html" class="nav-login-action" id="userNavLink" aria-current="page">Inicia sesión</a>
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Inicio y servicios</a>
+        <a href="empresa.html">Sobre la empresa</a>
+        <a href="cotizacion.html" id="quoteNavLink" hidden>Cotización</a>
+        <a href="preguntas.html">Preguntas frecuentes</a>
+        <a class="instagram-link" href="https://www.instagram.com/solucionesdelmaule.cl/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/instagram-icon.svg" alt="" aria-hidden="true" />Instagram
+        </a>
+        <a href="#" class="btn btn-whatsapp-nav js-whatsapp-direct" data-servicio="Consulta General">
+          <span class="wa-icon"><img src="assets/whatsapp-icon.svg" alt="" aria-hidden="true" /></span>WhatsApp Directo
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container auth-container">
+      <div class="page-intro">
+        <span class="section-tag">Área privada</span>
+        <h1>Acceso a tu cuenta</h1>
+        <p>Ingresa como cliente para enviar solicitudes por el sitio web, o como administrador para gestionarlas.</p>
+      </div>
+      <div class="auth-card">
+        <div class="auth-tabs" role="group" aria-label="Tipo de cuenta">
+          <button type="button" class="auth-tab active" data-access-role="client" aria-pressed="true">Cliente</button>
+          <button type="button" class="auth-tab" data-access-role="admin" aria-pressed="false">Administrador</button>
+        </div>
+
+        <section id="clientAccess">
+          <form id="clientLoginForm" class="auth-form">
+            <h2>Iniciar sesión como cliente</h2>
+            <div class="form-group">
+              <label for="clientLoginEmail">Correo electrónico</label>
+              <input type="email" id="clientLoginEmail" name="email" autocomplete="email" required />
+            </div>
+            <div class="form-group">
+              <label for="clientLoginPassword">Contraseña</label>
+              <input type="password" id="clientLoginPassword" name="password" autocomplete="current-password" required />
+            </div>
+            <button type="submit" class="btn btn-primary auth-submit">Iniciar sesión</button>
+          </form>
+          <p class="auth-switch-text" id="registerPrompt">¿No tienes cuenta? <button type="button" class="auth-switch-link" id="showRegisterLink">Créala</button></p>
+
+          <form id="clientRegisterForm" class="auth-form" hidden>
+            <h2>Crear cuenta de cliente</h2>
+            <div class="form-group">
+              <label for="registerName">Nombre completo</label>
+              <input type="text" id="registerName" name="name" autocomplete="name" minlength="2" maxlength="100" required />
+            </div>
+            <div class="form-group">
+              <label for="registerEmail">Correo electrónico</label>
+              <input type="email" id="registerEmail" name="email" autocomplete="email" required />
+            </div>
+            <div class="form-group">
+              <label for="registerPassword">Contraseña (mínimo 12 caracteres)</label>
+              <input type="password" id="registerPassword" name="password" autocomplete="new-password" minlength="12" required />
+            </div>
+            <button type="submit" class="btn btn-outline-dark auth-submit">Crear cuenta</button>
+            <p class="auth-switch-text">¿Ya tienes una cuenta? <button type="button" class="auth-switch-link" id="showLoginLink">Inicia sesión</button></p>
+          </form>
+        </section>
+
+        <section id="adminAccess" hidden>
+          <form id="adminLoginForm" class="auth-form">
+            <h2>Acceso de administración</h2>
+            <p class="form-note">La cuenta administradora se configura al iniciar el servidor; no existe registro público de administradores.</p>
+            <div class="form-group">
+              <label for="adminLoginEmail">Correo administrador</label>
+              <input type="email" id="adminLoginEmail" name="email" autocomplete="username" required />
+            </div>
+            <div class="form-group">
+              <label for="adminLoginPassword">Contraseña</label>
+              <input type="password" id="adminLoginPassword" name="password" autocomplete="current-password" required />
+            </div>
+            <button type="submit" class="btn btn-primary auth-submit">Ingresar a administración</button>
+          </form>
+        </section>
+
+        <p id="accessFeedback" class="form-feedback" role="status" aria-live="polite" hidden></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/logo-soluciones-maule.jpeg" alt="Soluciones del Maule" width="210" height="140" class="footer-logo" />
+        <p class="footer-desc">Servicios técnicos confiables en Gasfitería, Electricidad, Soporte Informático y Climatización en Talca y sus alrededores.</p>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="index.html#servicios">Gasfitería Integral</a></li>
+          <li><a href="index.html#servicios">Electricidad SEC</a></li>
+          <li><a href="index.html#servicios">Soporte Informático</a></li>
+          <li><a href="index.html#servicios">Aire Acondicionado</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>Talca y sus alrededores</li>
+          <li><span class="social-link"><img src="assets/whatsapp-icon.svg" alt="" aria-hidden="true" />WhatsApp: <span id="footerPhoneDisplay">+56 9 9800 1169</span></span></li>
+          <li><a class="social-link" href="https://www.instagram.com/solucionesdelmaule.cl/" target="_blank" rel="noopener noreferrer"><img src="assets/instagram-icon.svg" alt="" aria-hidden="true" />@solucionesdelmaule.cl</a></li>
+          <li>sociedadesdelmaule.cl@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Soluciones del Maule. Todos los derechos reservados.</p></div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/access.js"></script>
+</body>
+</html>

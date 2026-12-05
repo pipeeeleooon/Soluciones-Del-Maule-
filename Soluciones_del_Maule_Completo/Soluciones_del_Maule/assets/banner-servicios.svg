@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F294A"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" rx="24" fill="url(#cardBg)"/>
+  <circle cx="520" cy="70" r="90" fill="#38BDF8" opacity="0.12"/>
+  <circle cx="80" cy="340" r="110" fill="#F97316" opacity="0.12"/>
+  
+  <!-- Tarjeta 1: Gasfitería -->
+  <rect x="40" y="45" width="245" height="140" rx="16" fill="#FFFFFF" opacity="0.08" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="82" cy="95" r="22" fill="#38BDF8" opacity="0.2"/>
+  <path d="M82 80 C82 80 71 94 71 101 A11 11 0 0 0 93 101 C93 94 82 80 82 80 Z" fill="#38BDF8"/>
+  <text x="118" y="92" font-family="Segoe UI, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">Gasfitería</text>
+  <text x="118" y="114" font-family="Segoe UI, sans-serif" font-size="12" fill="#CBD5E1">Fugas, calefont y redes</text>
+  <rect x="60" y="142" width="110" height="24" rx="12" fill="#38BDF8" opacity="0.25"/>
+  <text x="74" y="158" font-family="Segoe UI, sans-serif" font-weight="600" font-size="11" fill="#38BDF8">Respuesta Rápida</text>
+
+  <!-- Tarjeta 2: Electricidad -->
+  <rect x="315" y="45" width="245" height="140" rx="16" fill="#FFFFFF" opacity="0.08" stroke="#F97316" stroke-width="1.5"/>
+  <circle cx="357" cy="95" r="22" fill="#F97316" opacity="0.2"/>
+  <polygon points="360,79 348,97 357,97 354,111 367,92 358,92" fill="#F97316"/>
+  <text x="393" y="92" font-family="Segoe UI, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">Electricidad</text>
+  <text x="393" y="114" font-family="Segoe UI, sans-serif" font-size="12" fill="#CBD5E1">Tableros, LED y norma SEC</text>
+  <rect x="335" y="142" width="115" height="24" rx="12" fill="#F97316" opacity="0.25"/>
+  <text x="348" y="158" font-family="Segoe UI, sans-serif" font-weight="600" font-size="11" fill="#F97316">Seguridad Certificada</text>
+
+  <!-- Tarjeta 3: Soporte Informático -->
+  <rect x="40" y="215" width="245" height="140" rx="16" fill="#FFFFFF" opacity="0.08" stroke="#16A34A" stroke-width="1.5"/>
+  <circle cx="82" cy="265" r="22" fill="#16A34A" opacity="0.2"/>
+  <rect x="70" y="255" width="24" height="16" rx="2" fill="none" stroke="#16A34A" stroke-width="2.5"/>
+  <line x1="66" y1="275" x2="98" y2="275" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="118" y="262" font-family="Segoe UI, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">Informática</text>
+  <text x="118" y="284" font-family="Segoe UI, sans-serif" font-size="12" fill="#CBD5E1">PC, redes Wi-Fi y pymes</text>
+  <rect x="60" y="312" width="115" height="24" rx="12" fill="#16A34A" opacity="0.25"/>
+  <text x="73" y="328" font-family="Segoe UI, sans-serif" font-weight="600" font-size="11" fill="#4ADE80">Soporte Integral</text>
+
+  <!-- Tarjeta 4: Aire Acondicionado -->
+  <rect x="315" y="215" width="245" height="140" rx="16" fill="#FFFFFF" opacity="0.08" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="357" cy="265" r="22" fill="#38BDF8" opacity="0.2"/>
+  <path d="M357 251 L357 279 M343 265 L371 265 M347 255 L367 275 M367 255 L347 275" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="393" y="262" font-family="Segoe UI, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">Climatización</text>
+  <text x="393" y="284" font-family="Segoe UI, sans-serif" font-size="12" fill="#CBD5E1">Split Inverter y mantención</text>
+  <rect x="335" y="312" width="115" height="24" rx="12" fill="#38BDF8" opacity="0.25"/>
+  <text x="348" y="328" font-family="Segoe UI, sans-serif" font-weight="600" font-size="11" fill="#38BDF8">Confort Todo el Año</text>
+</svg>

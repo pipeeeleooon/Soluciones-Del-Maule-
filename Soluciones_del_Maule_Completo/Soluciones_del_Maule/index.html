@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Soluciones del Maule: Gasfitería, electricidad, soporte informático y aire acondicionado en Talca y sus alrededores." />
+  <title>Soluciones del Maule | Gasfitería, Electricidad, Informática y Climatización</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Barra superior de contacto rápido -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <span class="top-bar-location"><strong>Talca</strong> y sus alrededores</span>
+      <div class="top-bar-actions">
+        <span class="top-bar-hours">Lun–Sáb · 08:30–20:00 · Urgencias coordinadas</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegación principal -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="nav-brand-group">
+        <a href="index.html" class="brand-logo" aria-label="Soluciones del Maule Inicio">
+          <img src="assets/logo-soluciones-maule.jpeg" alt="Logotipo Soluciones del Maule" width="170" height="113" />
+        </a>
+      </div>
+      <div class="nav-actions-group">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <a href="acceso.html" class="nav-login-action" id="userNavLink">Inicia sesión</a>
+      </div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" aria-current="page">Inicio y servicios</a>
+        <a href="empresa.html">Sobre la empresa</a>
+        <a href="cotizacion.html" id="quoteNavLink" hidden>Cotización</a>
+        <a href="preguntas.html">Preguntas frecuentes</a>
+        <a class="instagram-link" href="https://www.instagram.com/solucionesdelmaule.cl/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/instagram-icon.svg" alt="" aria-hidden="true" />Instagram
+        </a>
+        <a href="#" class="btn btn-whatsapp-nav js-whatsapp-direct" data-servicio="Consulta General">
+          <span class="wa-icon"><img src="assets/whatsapp-icon.svg" alt="" aria-hidden="true" /></span>WhatsApp Directo
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sección Hero -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge-regional">Soluciones técnicas integrales en Talca y sus alrededores</span>
+        <h1>Todo lo que tu hogar o empresa necesita, <span class="highlight-orange">en un solo lugar</span>.</h1>
+        <p class="hero-subtitle">
+          Especialistas locales en <strong>Gasfitería</strong>, <strong>Electricidad</strong>, <strong>Soporte Informático</strong> y <strong>Aire Acondicionado</strong>. Diagnóstico claro, garantía real y atención directa por WhatsApp.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="cotizacion.html" class="btn btn-primary">Solicitar una cotización</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <strong>4 Áreas</strong>
+            <span>Técnicas integradas</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <strong>100%</strong>
+            <span>Garantía de trabajo</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <strong>&lt; 15 min</strong>
+            <span>Respuesta por WhatsApp</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Áreas de servicio">
+        <h2 class="hero-areas-title">Cuatro especialidades. Un solo equipo.</h2>
+        <ul class="hero-service-list">
+          <li><span>01</span><div><strong>Gasfitería</strong><small>Reparación e instalaciones</small></div></li>
+          <li><span>02</span><div><strong>Electricidad</strong><small>Instalaciones y mantención</small></div></li>
+          <li><span>03</span><div><strong>Soporte informático</strong><small>Equipos y redes</small></div></li>
+          <li><span>04</span><div><strong>Climatización</strong><small>Aire acondicionado</small></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Servicios -->
+  <section class="section services-section" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nuestras Especialidades</span>
+        <h2>Servicios Técnicos Profesionales</h2>
+        <p>Resolvemos fallas urgentes, instalaciones nuevas y mantenciones preventivas con herramientas adecuadas y repuestos certificados.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Servicio 1: Gasfitería -->
+        <article class="service-card card-celeste">
+          <h3>Gasfitería Integral</h3>
+          <p>Soluciones limpias y duraderas para redes de agua potable, alcantarillado y artefactos sanitarios.</p>
+          <ul class="service-list">
+            <li>Detección y reparación de fugas de agua</li>
+            <li>Instalación y mantención de calefont</li>
+            <li>Cambio de grifería, WC, lavaplatos y llaves</li>
+            <li>Destape de cañerías y redes domiciliarias</li>
+          </ul>
+          <div class="service-footer">
+            <span class="price-ref">Visita técnica desde <strong>$20.000 CLP</strong></span>
+          </div>
+        </article>
+
+        <!-- Servicio 2: Electricidad -->
+        <article class="service-card card-naranjo">
+          <h3>Electricidad Domiciliaria y Comercial</h3>
+          <p>Instalaciones seguras bajo normativa vigente para proteger tus equipos y tu familia.</p>
+          <ul class="service-list">
+            <li>Armado y normalización de tableros eléctricos</li>
+            <li>Instalación de automáticos, diferenciales y tierra</li>
+            <li>Iluminación LED interior, exterior y focos solares</li>
+            <li>Detección de cortocircuitos y recableado</li>
+          </ul>
+          <div class="service-footer">
+            <span class="price-ref">Visita técnica desde <strong>$20.000 CLP</strong></span>
+          </div>
+        </article>
+
+        <!-- Servicio 3: Soporte Informático -->
+        <article class="service-card card-verde">
+          <h3>Soporte Informático y Redes</h3>
+          <p>Asistencia tecnológica para hogares, estudiantes y pymes de Talca y sus alrededores.</p>
+          <ul class="service-list">
+            <li>Mantención preventiva y limpieza de notebooks/PC</li>
+            <li>Formateo, optimización SSD y respaldo de datos</li>
+            <li>Configuración de redes Wi-Fi, routers y cableado</li>
+            <li>Soporte de software y asesoría TI para comercios</li>
+          </ul>
+          <div class="service-footer">
+            <span class="price-ref">Diagnóstico desde <strong>$15.000 CLP</strong></span>
+          </div>
+        </article>
+
+        <!-- Servicio 4: Aire Acondicionado -->
+        <article class="service-card card-azul">
+          <h3>Aire Acondicionado y Climatización</h3>
+          <p>Confort térmico eficiente en verano e invierno con instalación y mantención especializada.</p>
+          <ul class="service-list">
+            <li>Instalación completa de equipos Split Inverter</li>
+            <li>Mantención preventiva, sanitización y limpieza</li>
+            <li>Revisión de presiones y carga de gas refrigerante</li>
+            <li>Diagnóstico de fallas electrónicas y drenajes</li>
+          </ul>
+          <div class="service-footer">
+            <span class="price-ref">Mantención desde <strong>$35.000 CLP</strong></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/logo-soluciones-maule.jpeg" alt="Soluciones del Maule" width="210" height="140" class="footer-logo" />
+        <p class="footer-desc">Servicios técnicos confiables en Gasfitería, Electricidad, Soporte Informático y Climatización en Talca y sus alrededores.</p>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="index.html#servicios">Gasfitería Integral</a></li>
+          <li><a href="index.html#servicios">Electricidad SEC</a></li>
+          <li><a href="index.html#servicios">Soporte Informático</a></li>
+          <li><a href="index.html#servicios">Aire Acondicionado</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto Directo</h4>
+        <ul>
+          <li>Talca y sus alrededores</li>
+          <li><span class="social-link"><img src="assets/whatsapp-icon.svg" alt="" aria-hidden="true" />WhatsApp: <span id="footerPhoneDisplay">+56 9 9800 1169</span></span></li>
+          <li><a class="social-link" href="https://www.instagram.com/solucionesdelmaule.cl/" target="_blank" rel="noopener noreferrer"><img src="assets/instagram-icon.svg" alt="" aria-hidden="true" />@solucionesdelmaule.cl</a></li>
+          <li>sociedadesdelmaule.cl@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Soluciones del Maule. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="#" class="whatsapp-float js-whatsapp-direct" data-servicio="Atención Rápida Web" aria-label="Contactar por WhatsApp">
+    <span class="wa-icon"><img src="assets/whatsapp-icon.svg" alt="" aria-hidden="true" /></span>
+    <span class="wa-text">WhatsApp</span>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

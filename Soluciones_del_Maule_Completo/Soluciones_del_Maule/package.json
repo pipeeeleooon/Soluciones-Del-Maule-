@@ -1,0 +1,13 @@
+{
+  "name": "soluciones-del-maule",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web y sistema local de solicitudes de Soluciones del Maule",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
